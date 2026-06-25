@@ -35691,5 +35691,12 @@
     "author": "Sofqi",
     "description": "MDRazor - Enhanced markdown editing: hide formatting markers, list enhancement with soft-break. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "dyse-sofqi/MDRazor"
+  },
+  {
+    "id": "pinit",
+    "name": "Pinit",
+    "author": "Habit Labs",
+    "description": "Pin notes to the top of their folder in the file explorer, with easy reordering.",
+    "repo": "Habit-Labs/Pinit"
   }
 ]
